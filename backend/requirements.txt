@@ -8,7 +8,7 @@ bcrypt==4.0.1
 psycopg[binary]==3.2.3
 pydantic-settings==2.7.1
 python-jose[cryptography]==3.3.0
-python-multipart==0.0.20
+python-multipart==0.0.27
 SQLAlchemy==2.0.36
 tzdata==2024.2
 uvicorn[standard]==0.34.0
